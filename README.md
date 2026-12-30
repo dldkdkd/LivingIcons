@@ -1,86 +1,60 @@
-<div align="center">
+# Adam Never Lack
 
-<img src="CydiaIcon.png" width="120" alt="LivingIcons">
+I build tweaks and tools for jailbroken iPhones, from animated icons to a dock you can swipe through.
 
-# LivingIcons
-### Your Home Screen, alive.
+[Storefront](https://dldkdkd.github.io/LivingIcons/) · [Haraka](https://dldkdkd.github.io/LivingIcons/haraka/) · [Free packages](#public-packages) · [Setup](#setup) · [FAQ and support](https://dldkdkd.github.io/LivingIcons/#support)
 
-Animated icons for jailbroken iOS.  
-GIFs, themes, per-app controls, live previews — built for iOS 17.
+## <img src="assets/haraka.svg" width="36" height="36" alt=""> Haraka (حركة)
 
-**[Website](https://dldkdkd.github.io/LivingIcons/)** · **[Add to Sileo](sileo://source/https://dldkdkd.github.io/LivingIcons/)**
+**Life in every icon.**
 
-<br>
+Haraka is my upcoming paid tweak for animated Home Screen icons. **It’s not for sale yet.** This repository hosts the website, public Gallery and existing packages, not Haraka’s source or a paid download.
 
-<img src="assets/icons/com.apple.MobileSMS/icon.gif" width="72" alt="Messages">&nbsp;&nbsp;
-<img src="assets/icons/com.apple.Preferences/icon.gif" width="72" alt="Settings">&nbsp;&nbsp;
-<img src="assets/icons/com.apple.Maps/icon.gif" width="72" alt="Maps">&nbsp;&nbsp;
-<img src="assets/icons/com.apple.camera/icon.gif" width="72" alt="Camera">&nbsp;&nbsp;
-<img src="assets/icons/com.apple.weather/icon.gif" width="72" alt="Weather">&nbsp;&nbsp;
-<img src="assets/icons/com.apple.Music/icon.gif" width="72" alt="Music">
+<img src="assets/motion-study.svg" width="440" alt="Illustration of Music, Messages and Weather icons following a rising curve">
 
-</div>
+### How Mix picks an icon
 
----
+[Try the interactive Mix demo](https://dldkdkd.github.io/LivingIcons/haraka/#mix). Put **Grove** first and **Dusk** second. Mix takes the first theme with a matching icon for each app.
 
-## What is LivingIcons?
+| App | First match | Why |
+| --- | --- | --- |
+| Music | Grove | Both themes cover it, so the first wins. |
+| Weather | Grove | Only Grove covers it. |
+| Photos | Dusk | Grove has no Photos icon. |
 
-LivingIcons replaces ordinary Home Screen icons with animated artwork.
+Reverse the order and only Music changes. Choose **Animate icons** to play the examples. These are original illustrations made for the website, not included themes, built-in GIFs or screenshots.
 
-Give one app its own GIF, install a complete animated theme, change animation speed and looping, or build your own theme from scratch. Everything is managed from a native Settings pane instead of a separate app.
+### From a single GIF to a theme
 
-Supports **GIF, APNG, PNG, JPG and JPEG** artwork.
+- **21 built-in GIFs** give you a starting set without a theme download.
+- **Gallery** is where you browse themes. The [public catalog (JSON)](https://dldkdkd.github.io/LivingIcons/gallery/index.json) lists artwork, credits and downloads.
+- **Studio** is where you put together a theme of your own, matching artwork to apps.
 
-### Highlights
+## Public packages
 
-- Animated Home Screen icons
-- Per-app animations
-- Full theme support
-- Animation speed and loop controls
-- Live previews in Settings
-- Installed-app browser and search
-- Theme importing from Files
-- Custom theme creation
-- Image and GIF compression
-- Notification badges stay above animations
-- Starter animation theme included
-- Relaxin / RootHide support
+These are the packages in [Adam’s Repo](https://dldkdkd.github.io/LivingIcons/#more-packages). The links open their individual package pages.
 
----
+- **[LivingIcons 1.0.1](https://dldkdkd.github.io/LivingIcons/depictions/livingicons/)** — the free legacy tweak. Assign GIFs or APNGs per app, preview themes and adjust playback in Settings.
+- **[LivingIcons Dumper 1.0.0](https://dldkdkd.github.io/LivingIcons/depictions/dumper/)** — export icons and bundle identifiers for theme making. Visit the Home Screen pages you need after installation, then remove the utility when finished.
+- **[LivingRespring 0.1.1](https://dldkdkd.github.io/LivingIcons/depictions/livingrespring/)** — use a GIF for the respring animation.
+- **[DockPages 0.4.0-alpha](https://dldkdkd.github.io/LivingIcons/depictions/dockpages/)** — swipe between pages of docked apps. This is an alpha build.
+- **[Atria English Patch 3.0.0](https://dldkdkd.github.io/LivingIcons/depictions/atriaenglish/)** — English translation for the RootHide build of Atria on Relaxin.
 
-## Preview
+## Setup
 
-<div align="center">
-
-<img src="assets/screenshots/IMG_4477_1785942728293.gif" width="230" alt="LivingIcons Settings">&nbsp;
-<img src="assets/screenshots/IMG_4480_1785944193246.gif" width="230" alt="LivingIcons apps">&nbsp;
-<img src="assets/screenshots/IMG_4481_1785945216147.gif" width="230" alt="LivingIcons themes">
-
-</div>
-
----
-
-## Install
-
-Add the repo to Sileo:
+For **LivingIcons 1.0.1** and the other public packages, [add Adam’s Repo to Sileo](sileo://source/https://dldkdkd.github.io/LivingIcons/) or paste this source URL into Sileo manually:
 
 ```text
 https://dldkdkd.github.io/LivingIcons/
 ```
 
-Install **LivingIcons**, respring, then open:
+Check the individual package requirements before installing. For the free legacy tweak, install **LivingIcons**, respring, then open **Settings → LivingIcons**. Choose an app to assign artwork or select a theme. Donations in LivingIcons are optional.
 
-```text
-Settings → LivingIcons
-```
+Legacy previews (animated GIFs): [Settings](assets/screenshots/IMG_4477_1785942728293.gif) · [Apps](assets/screenshots/IMG_4480_1785944193246.gif) · [Themes](assets/screenshots/IMG_4481_1785945216147.gif)
 
-That's it.
+### Making a LivingIcons theme
 
----
-
-## Making a Theme
-
-Make a folder and put your animated/static icon files inside it. Name each file after the app's **bundle identifier**.
+Name artwork files after the apps’ bundle identifiers. For example:
 
 ```text
 My Theme/
@@ -90,101 +64,8 @@ My Theme/
 └── com.apple.weather.gif
 ```
 
-Import the folder from **Settings → LivingIcons → My Themes**, or manage themes manually with Filza.
+Import the folder from **Settings → LivingIcons → My Themes**. LivingIcons also accepts APNG, PNG, JPG and JPEG artwork.
 
-Don't know the bundle IDs? Use **LivingIcons Dumper**.
+### Reporting a problem
 
----
-
-## LivingIcons Dumper
-
-A small companion utility for theme makers.
-
-Install it, respring, then browse through the Home Screen pages and folders you want to capture. Dumper collects app icons and bundle identifiers so it's easy to match your theme files to the right apps.
-
-Once you've got what you need, uninstall it.
-
----
-
-## More from the repo
-
-### LivingRespring
-Choose any GIF for the iOS 17 respring animation. LivingRespring automatically prepares it into safe PNG frames for use during respring.
-
-### DockPages
-Swipe between multiple pages directly inside the iPhone dock.
-
-- Up to five dock pages
-- Up to four apps per page
-- Smooth horizontal swiping
-- Designed for iOS 17
-
-> **DockPages is an alpha.** If something breaks, include your device, iOS version and Relaxin version when reporting it.
-
-### Atria English Patch
-Translates the RootHide / Relaxin build of Atria into English, including its Home Screen editor and preference resources.
-
----
-
-## Compatibility
-
-| | |
-|---|---|
-| **iOS** | iOS 17 |
-| **Jailbreak** | Relaxin / RootHide |
-| **Architecture** | arm64e |
-| **Injection** | ElleKit |
-| **Legacy ABI** | `oldabi` where required |
-
-Required compatibility packages are handled through package dependencies when applicable.
-
----
-
-## Add Adam's Repo
-
-<div align="center">
-
-```text
-https://dldkdkd.github.io/LivingIcons/
-```
-
-**[Open the repo](https://dldkdkd.github.io/LivingIcons/)** · **[Add to Sileo](sileo://source/https://dldkdkd.github.io/LivingIcons/)**
-
-</div>
-
----
-
-## Bug reports
-
-If something isn't working, include:
-
-- Device model
-- iOS version
-- Relaxin version
-- ElleKit version
-- Package version
-- Active theme, if relevant
-- Screenshot or SpringBoard crash log
-
-The more useful information in the report, the easier it is to reproduce.
-
----
-
-## Support the project
-
-LivingIcons is free. If you want to support development, there's a donation option inside **Settings → LivingIcons**.
-
-No features are locked behind it.
-
----
-
-<div align="center">
-
-<img src="CydiaIcon.png" width="64" alt="LivingIcons">
-
-### LivingIcons
-**Bring your Home Screen to life.**
-
-Made by **Adam Never Lack**
-
-</div>
+[Search GitHub Issues](https://github.com/dldkdkd/LivingIcons/issues) or sign in and choose **New issue**. Include the package and version, device model, iOS version, jailbreak and injection versions, active theme and steps to reproduce. **Reports are public.** Remove personal information and device identifiers from screenshots or crash logs before posting.

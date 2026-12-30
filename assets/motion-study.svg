@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 390" width="540" height="390" role="img" aria-labelledby="title">
+  <title id="title">Music, Messages and Weather icons following a rising curve</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tile { animation: settle 900ms cubic-bezier(.17,.88,.28,1.13) backwards; }
+      .middle { animation-delay: 100ms; }
+      .last { animation-delay: 200ms; }
+      .trail { animation: trace 1350ms cubic-bezier(.25,.65,.28,1) backwards; }
+      @keyframes settle { from { transform: translate(-18px, 16px); opacity: 0; } }
+      @keyframes trace { from { stroke-dashoffset: 860; } to { stroke-dashoffset: 0; } }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="55%" cy="48%" r="65%">
+      <stop stop-color="#485235"/><stop offset="1" stop-color="#20231f"/>
+    </radialGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#f8f4e7" opacity=".21"/>
+    </pattern>
+    <linearGradient id="green" x2=".8" y2="1">
+      <stop stop-color="#e0ebad"/><stop offset="1" stop-color="#a6b870"/>
+    </linearGradient>
+    <path id="curve" d="M-8 286 C171 447 149 78 276 184 S435 -2 555 77"/>
+    <path id="tile" d="M0 -64 C53 -64 64 -53 64 0 S53 64 0 64 -64 53 -64 0 -53 -64 0 -64Z"/>
+  </defs>
+  <rect width="540" height="390" rx="32" fill="url(#glow)"/>
+  <rect width="540" height="390" rx="32" fill="url(#dots)"/>
+  <g fill="none" stroke="#ccdc90">
+    <g opacity=".45">
+      <use href="#curve" y="-32"/><use href="#curve" y="-16"/>
+      <use href="#curve" y="16"/><use href="#curve" y="32"/>
+    </g>
+    <use class="trail" href="#curve" stroke-width="3" stroke-dasharray="860"/>
+    <path d="M26 37h22M37 26v22M492 353h22M503 342v22" stroke-width="2"/>
+  </g>
+  <g transform="translate(106 284) rotate(-13) scale(.8)">
+    <g class="tile">
+      <use href="#tile" fill="#20231f" stroke="#bccd84" stroke-width="2"/>
+      <g fill="#ccdc90">
+        <path d="M-21 -22 29 -34V17H21V-16L-13 -8V25H-21Z"/>
+        <ellipse cx="-26" cy="25" rx="13" ry="10"/><ellipse cx="16" cy="17" rx="13" ry="10"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(267 184) rotate(8) scale(1.22)">
+    <g class="tile middle">
+      <use href="#tile" fill="#f8f4e7"/>
+      <path fill="#282d21" d="M0 -32C51 -32 52 28 0 28Q-5 28 -10 27L-30 36  -26 20C-51 0 -34 -32 0 -32Z"/>
+      <g fill="#ccdc90"><circle cx="-15" cy="-2" r="4.6"/><circle cy="-2" r="4.6"/><circle cx="15" cy="-2" r="4.6"/></g>
+    </g>
+  </g>
+  <g transform="translate(434 108) rotate(-10) scale(.88)">
+    <g class="tile last">
+      <use href="#tile" fill="url(#green)"/>
+      <circle r="20" fill="#282d21"/>
+      <path d="M0 -31v-8M0 31v8M31 0h8M-31 0h-8M22 22l6 6M-22 -22l-6 -6M-22 22l-6 6M22 -22l6 -6" stroke="#282d21" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

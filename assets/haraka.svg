@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" width="110" height="110">
+  <title>Haraka</title>
+  <rect width="110" height="110" rx="29" fill="#18261d"/>
+  <g fill="none" stroke-linecap="round" stroke-width="7.5">
+    <path stroke="#427552" d="M22 72 C43 72 46 34 72 34 H88"/>
+    <path stroke="#7db88f" d="M22 55 H35 C55 55 55 22 82 22"/>
+    <path stroke="#e6f2e6" d="M22 88 H42 C72 88 71 51 88 55"/>
+  </g>
+</svg>
