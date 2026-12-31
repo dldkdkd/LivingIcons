@@ -3,9 +3,9 @@
 ## Run locally
 
 - This is the static `main` branch of `dldkdkd/LivingIcons`. No site build, package installation, bundler or JavaScript runtime is required. `.nojekyll` and the existing case-sensitive `/LivingIcons/` URLs matter.
-- Preview `index.html` in a browser when permitted. For directory links like `depictions/livingicons/`, serve the checkout with a static HTTP server that supports `index.html`. For example, on a development machine with Python 3, run `python3 -m http.server 8000 --bind 127.0.0.1` at the root and visit `http://127.0.0.1:8000/`. Python is not required for the checks below. Do not deploy for testing.
+- Preview `index.html` in a browser when permitted. For directory links like `depictions/dockpages/`, serve the checkout with a static HTTP server that supports `index.html`. For example, on a development machine with Python 3, run `python3 -m http.server 8000 --bind 127.0.0.1` at the root and visit `http://127.0.0.1:8000/`. Python is not required for the checks below. Do not deploy for testing.
 - `index.html` is Adam’s storefront. `haraka/index.html` is the product page under `/LivingIcons/haraka/`. Both use `assets/portfolio.css`. The Mix icons are original inline SVGs; playback is opt-in. Keep legacy Gallery art and credits separate from promotional content. The two 1200×630 share cards are static PNGs, not screenshots. Check GitHub Issues is still enabled before changing the support links.
-- **Pre-publication check:** the local commit `8ee0e06` introduced four third-party promotional stills. They are not in the current site, but pushing the original local commit chain would publish them in history. Check artwork permissions and commit author privacy with the owner before any push. Do not rewrite history without explicit authorization.
+- **Pre-publication check:** inspect the full outgoing commit range for third-party promotional assets and private information, including Git author and committer addresses. Do not rewrite history without explicit authorization.
 
 ## Check changes offline
 
@@ -40,4 +40,4 @@ LC_ALL=C perl -MJSON::PP -e '
 
 ## Public boundary
 
-Haraka (حركة) is an upcoming paid release, not an available package. Keep the private tweak, source and paid builds out of this repository. Do not advertise a store, approval, price, date or compatibility without confirmation. LivingIcons 1.0.1 is the free legacy package. Preserve published archive, Gallery, depiction, source and package URLs. A push can change the live site; leave work local unless explicitly asked to publish.
+Haraka (حركة) is an upcoming paid release, not an available package. Keep the private tweak, source and paid builds out of this repository. Do not advertise a store, approval, price, date or compatibility without confirmation. The original LivingIcons package has been retired from this source. Keep LivingIcons Dumper separate. Preserve `/LivingIcons/`, the Gallery including historical names, and the remaining package, depiction and archive URLs. This source tracks `Packages`, `Packages.gz`, `Packages.bz2` and `Release` directly. When changing the package set, run `python3 update_repo.py` on a machine with Python 3 and `dpkg-deb`, or filter the existing stanzas for a removal and regenerate both compressed feeds and all Release checksums. Verify decompressed bytes and each remaining package before publishing. A push can change the live site; leave work local unless explicitly asked to publish.

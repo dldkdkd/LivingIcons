@@ -7,7 +7,6 @@ root = Path(__file__).resolve().parent
 base_url = "https://dldkdkd.github.io/LivingIcons"
 
 depictions = {
-    "com.adam.livingicons": "livingicons",
     "com.adam.dockpages": "dockpages",
     "com.adam.livingiconsdumper": "dumper",
     "com.adam.livingrespring": "livingrespring",
@@ -75,7 +74,7 @@ release = [
     "Codename: ios",
     "Architectures: iphoneos-arm64 iphoneos-arm64e",
     "Components: main",
-    "Description: LivingIcons, DockPages, and jailbreak utilities by Adam.",
+    "Description: DockPages, LivingRespring, and jailbreak utilities by Adam Never Lack.",
     "Icon: https://dldkdkd.github.io/LivingIcons/CydiaIcon.png",
     f"Date: {formatdate(usegmt=True)}",
 ]

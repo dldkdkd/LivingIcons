@@ -5,18 +5,18 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: LivingIcons, DockPages, and jailbreak utilities by Adam.
+Description: DockPages, LivingRespring, and jailbreak utilities by Adam Never Lack.
 Icon: https://dldkdkd.github.io/LivingIcons/CydiaIcon.png
-Date: Sat, 15 Aug 2026 06:21:50 GMT
+Date: Thu, 31 Dec 2026 02:33:55 GMT
 MD5Sum:
- 8a973754aaba54312b39f0b886cfbabb             3449 Packages
- ecb4e85f8c144360c65557181e4fd640             1188 Packages.gz
- cf471d8c021f9b9536be885a273bf873             1365 Packages.bz2
+ 73b7fa72a3fe2a1a6697512916598bf5             2684 Packages
+ 8fcea21c7199518fced829c4968faa78              989 Packages.gz
+ c0703aa1fa2669ab863ec930d8147c6b             1167 Packages.bz2
 SHA1:
- d739648dba80788a623488a54cecceed5be883fb             3449 Packages
- 41658392f6d195091ee0464a4a6f443eb0478c3f             1188 Packages.gz
- 873ec60a8c9622ae035b5a1215e90feeb13bd8e0             1365 Packages.bz2
+ 3e548cf07e406054cfe942c99f57484e829b214c             2684 Packages
+ 9e583eb05522a14561046d9cea1f1685db758668              989 Packages.gz
+ ce87dbe6d270853141d686a6674ec5a05e5d6075             1167 Packages.bz2
 SHA256:
- cfe831b19bf867281e6bba65274a22798bb65842082958f07925dbc61c71e26a             3449 Packages
- 5ef7a62c4a4b7dc8e2e226f5efdc69a5aa2126329dec2ed0a908a5bb0879fe2d             1188 Packages.gz
- 53618909dad9928ff8dc17647440b26a862f5cf0aca3473a7872ea6bbc7b1a05             1365 Packages.bz2
+ e398ced6d41b46fe4440f1bc32f109d23049725e2e1cf04bda7a4e433b230501             2684 Packages
+ 62079107b2c7734a6e60e942ac2819ce5231326c75d7760189a9d7c685850601              989 Packages.gz
+ 95bdcf61c08a4621d9393a9e666db2e1bb5aa9327cf3f9c8acd3b9fba47d04c9             1167 Packages.bz2

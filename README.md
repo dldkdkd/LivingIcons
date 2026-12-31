@@ -34,7 +34,6 @@ Reverse the order and only Music changes. Choose **Animate icons** to play the e
 
 These are the packages in [Adam’s Repo](https://dldkdkd.github.io/LivingIcons/#more-packages). The links open their individual package pages.
 
-- **[LivingIcons 1.0.1](https://dldkdkd.github.io/LivingIcons/depictions/livingicons/)** — the free legacy tweak. Assign GIFs or APNGs per app, preview themes and adjust playback in Settings.
 - **[LivingIcons Dumper 1.0.0](https://dldkdkd.github.io/LivingIcons/depictions/dumper/)** — export icons and bundle identifiers for theme making. Visit the Home Screen pages you need after installation, then remove the utility when finished.
 - **[LivingRespring 0.1.1](https://dldkdkd.github.io/LivingIcons/depictions/livingrespring/)** — use a GIF for the respring animation.
 - **[DockPages 0.4.0-alpha](https://dldkdkd.github.io/LivingIcons/depictions/dockpages/)** — swipe between pages of docked apps. This is an alpha build.
@@ -42,29 +41,13 @@ These are the packages in [Adam’s Repo](https://dldkdkd.github.io/LivingIcons/
 
 ## Setup
 
-For **LivingIcons 1.0.1** and the other public packages, [add Adam’s Repo to Sileo](sileo://source/https://dldkdkd.github.io/LivingIcons/) or paste this source URL into Sileo manually:
+In Sileo, open **Sources**, add the address below and refresh. You can also use the [Add to Sileo button on the website](https://dldkdkd.github.io/LivingIcons/#setup).
 
 ```text
 https://dldkdkd.github.io/LivingIcons/
 ```
 
-Check the individual package requirements before installing. For the free legacy tweak, install **LivingIcons**, respring, then open **Settings → LivingIcons**. Choose an app to assign artwork or select a theme. Donations in LivingIcons are optional.
-
-Legacy previews (animated GIFs): [Settings](assets/screenshots/IMG_4477_1785942728293.gif) · [Apps](assets/screenshots/IMG_4480_1785944193246.gif) · [Themes](assets/screenshots/IMG_4481_1785945216147.gif)
-
-### Making a LivingIcons theme
-
-Name artwork files after the apps’ bundle identifiers. For example:
-
-```text
-My Theme/
-├── com.apple.MobileSMS.gif
-├── com.apple.Preferences.gif
-├── com.apple.Music.gif
-└── com.apple.weather.gif
-```
-
-Import the folder from **Settings → LivingIcons → My Themes**. LivingIcons also accepts APNG, PNG, JPG and JPEG artwork.
+Open **Adam’s Repo**, choose a package and check its requirements. Review the installation queue before confirming. Haraka isn’t available from this source.
 
 ### Reporting a problem
 

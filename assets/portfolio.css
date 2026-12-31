@@ -36,10 +36,10 @@ header { border-bottom: 1px solid var(--line); }
 .signature { color: var(--ivory); gap: .65rem; font-weight: 750; font-size: 1.15rem; letter-spacing: -.04em; text-decoration: none; }
 .signature::before { content: ""; width: .95rem; height: 1.1rem; border: 3px solid var(--leaf); border-radius: 100% 0 100% 0; transform: rotate(14deg); }
 nav { gap: clamp(1rem, 4vw, 2rem); }
-.bar a, .actions a, .between a, .legacy > a, #setup > div:last-child a { display: inline-flex; align-items: center; min-height: 2.8rem; }
+.bar a, .actions a, .between a, #setup > div:last-child a { display: inline-flex; align-items: center; min-height: 2.8rem; }
 nav a { color: var(--ivory); text-decoration: none; font-weight: 500; }
 nav a:hover, nav [aria-current], .signature:hover { color: var(--leaf); text-decoration: underline; }
-.split, .features, .packages, .legacy, .intro { display: grid; grid-template-columns: minmax(0, 1fr); }
+.split, .features, .packages, .intro { display: grid; grid-template-columns: minmax(0, 1fr); }
 .split, .intro { gap: clamp(2rem, 6vw, 5rem); align-items: center; }
 .block { padding-block: clamp(3rem, 7vw, 5.5rem); }
 .label, code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
@@ -77,9 +77,6 @@ nav a:hover, nav [aria-current], .signature:hover { color: var(--leaf); text-dec
 .spotlight img { display: block; width: 100%; height: auto; max-width: 34rem; justify-self: center; }
 .packages { gap: 1rem; margin-top: 2rem; }
 .packages article { border: 1px solid var(--line); border-radius: 1.3rem; padding: clamp(1.2rem, 3.5vw, 2.2rem); }
-.packages .legacy { background: #e4e8cc; grid-column: 1 / -1; align-items: center; gap: 1rem; }
-.legacy h3 { font-size: clamp(1.55rem, 3vw, 2rem); }
-.legacy > a { justify-self: start; font-weight: 650; }
 h3 a { color: inherit; text-decoration-color: var(--accent); display: inline-block; padding-block: .3rem; }
 h3 a::after { content: ""; display: inline-block; width: .35em; height: .35em; margin: 0 0 .15em .6em; border-top: 2px solid var(--accent); border-right: 2px solid var(--accent); transform: rotate(45deg); }
 .packages .label { margin-bottom: .4rem; }
@@ -148,7 +145,6 @@ footer { color: var(--muted); }
   .intro { grid-template-columns: 1.55fr 1fr; }
   .intro p { justify-self: end; }
   h1, #flagship { font-size: clamp(4rem, 6.6vw, 5.75rem); }
-  .legacy { grid-template-columns: 1fr auto; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .button { transition: transform .3s var(--spring), background .3s var(--glide); }
