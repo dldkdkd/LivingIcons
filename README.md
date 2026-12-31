@@ -2,13 +2,13 @@
 
 I build tweaks and tools for jailbroken iPhones, from animated icons to a dock you can swipe through.
 
-[Storefront](https://dldkdkd.github.io/LivingIcons/) · [Haraka](https://dldkdkd.github.io/LivingIcons/haraka/) · [Free packages](#public-packages) · [Setup](#setup) · [FAQ and support](https://dldkdkd.github.io/LivingIcons/#support)
+[Storefront](https://dldkdkd.github.io/LivingIcons/) · [Haraka](https://dldkdkd.github.io/LivingIcons/haraka/) · [Haraka Privacy](https://dldkdkd.github.io/LivingIcons/haraka/privacy/) · [Free packages](#public-packages) · [Setup](#setup) · [FAQ and support](https://dldkdkd.github.io/LivingIcons/#support)
 
 ## <img src="assets/haraka.svg" width="36" height="36" alt=""> Haraka (حركة)
 
 **Life in every icon.**
 
-Haraka is my upcoming paid tweak for animated Home Screen icons. **It’s not for sale yet.** This repository hosts the website, public Gallery and existing packages, not Haraka’s source or a paid download.
+Haraka is my animated Home Screen icon tweak, submitted to Chariz as a free release. It isn’t available to install yet, and submission does not mean Chariz has approved it. This repository hosts the website and public Gallery, not Haraka’s source or a package download.
 
 <img src="assets/motion-study.svg" width="440" alt="Illustration of Music, Messages and Weather icons following a rising curve">
 
